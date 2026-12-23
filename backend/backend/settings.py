@@ -8,9 +8,11 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 
 load_dotenv()
 
-SECRET_KEY = os.getenv('DJANGO_SECRET_KEY')
-if not SECRET_KEY:
-    raise ValueError("DJANGO_SECRET_KEY не задан")
+SECRET_KEY = 'django-insecure-j_89af+30&&4qm*8z9_(^zz8p4-ho8z_m6ylm0s$h!-p@on1_^'
+
+# SECRET_KEY = os.getenv('DJANGO_SECRET_KEY')
+# if not SECRET_KEY:
+#     raise ValueError("DJANGO_SECRET_KEY не задан")
 # 'django-insecure-j_89af+30&&4qm*8z9_(^zz8p4-ho8z_m6ylm0s$h!-p@on1_^'
 
 DEBUG = os.getenv('DJANGO_DEBUG', 'False') == 'True'
