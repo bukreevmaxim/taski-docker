@@ -1,8 +1,8 @@
 from pathlib import Path
 import os
+from dotenv import load_dotenv
 BASE_DIR = Path(__file__).resolve().parent.parent
 
-from dotenv import load_dotenv()
 
 load_dotenv()
 
@@ -13,7 +13,7 @@ if not SECRET_KEY:
 
 DEBUG = os.getenv('DJANGO_DEBUG', 'False') == 'True'
 
-ALLOWED_HOSTS = ['localhost', '127.0.0.1']
+ALLOWED_HOSTS = ['51.250.77.199', '51.250.77.199:8000', 'localhost', '127.0.0.1']
 
 
 # Application definition
